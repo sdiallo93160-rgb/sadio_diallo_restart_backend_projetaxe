@@ -9,7 +9,7 @@
 
             <script> //fetch = récupérer des données sur la saison 4 et json pour structurer les données
                async function fetchSeason4() {
-                    return fetch("https://api.themoviedb.org/3/tv/91239/season/4?api_key=3b3fa752ae8a78d1dd6dc689b64971ea&language=en-US")
+                    return fetch("https://api.themoviedb.org/3/tv/91239/season/4?api_key=&language=en-US")
                     //pour gérer les réponses
                     .then(response => response.json()) 
                 }
